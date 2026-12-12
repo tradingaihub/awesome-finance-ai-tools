@@ -146,6 +146,7 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 - ✅ [AlphaSMO tools](https://github.com/alphasmo/alphasmo-tools) — 13F holdings, Form 4 insider trades and smart-money signals. ⭐ 2 · [details](https://tradingaihub.com/tools/alphasmo/)
 - ✅ [Edgrapi skills](https://github.com/paperandbeyond23-gif/edgrapi-skills) — SEC EDGAR insider trades, 8-Ks, 13F/13D-G, XBRL and full-text search. ⭐ 1 · [details](https://tradingaihub.com/tools/edgrapi-skills/)
 - ✅ [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) *(official)* — Official SEC JSON APIs for company submissions and XBRL financial data. · [details](https://tradingaihub.com/tools/sec-edgar-api/)
+- [Unhidea Wall Street Research MCP](https://github.com/lijiumixin/unhidea-research-mcp) - Remote Streamable HTTP & OAuth 2.0 MCP server for Wall Street sell-side equity research, cross-bank company packs, and market briefings. `official`
 
 ## Quant & backtesting
 
