@@ -97,6 +97,7 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 - ✅ [CoinGecko API](https://www.coingecko.com/en/api) *(official)* — Crypto prices, market caps, exchanges and on-chain DEX data. · [details](https://tradingaihub.com/tools/coingecko-api/)
 - ✅ [CoinBoss API](https://www.coinboss.com) *(official)* — Official REST API for aggregated crypto derivatives and market data: liquidations, open interest, funding rates, long/short ratios and ETF flows. Market data only; currently free. · [details](https://tradingaihub.com/tools/coinboss-api/)
 - ✅ [CoinGecko MCP](https://docs.coingecko.com/ai-integration/mcp-server) *(official)* — Official CoinGecko MCP server; public keyless endpoint plus a Pro endpoint. · [details](https://tradingaihub.com/tools/coingecko-mcp/)
+- [Viper402](https://github.com/viper402dev/viper402) - Pre-trade safety checks for Solana and Base trading agents, via an MCP server (`viper402-mcp`) and an x402 pay-per-call API, returning SAFE/CAUTION/BLOCK before a buy or signature. `official`
 
 ## Accounting & bookkeeping
 
