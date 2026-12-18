@@ -63,6 +63,7 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 - ✅ [TradingView MCP (official)](https://www.tradingview.com/mcp/docs) *(official)* — TradingView's own hosted MCP server (public beta): OHLCV, screeners, technicals, fundamentals, news, watchlists and price alerts. · [details](https://tradingaihub.com/tools/tradingview-official-mcp/)
 - ✅ [Financial Modeling Prep MCP (official)](https://site.financialmodelingprep.com/developer/docs/mcp-server) *(official)* — FMP's official hosted MCP server: quotes, financial statements, technical indicators, news and filings as 27 dataset tools. · [details](https://tradingaihub.com/tools/fmp-mcp/)
 - ✅ [Finnhub MCP (official)](https://finnhub.io/static/finnhub-how-to-connect-mcp-server.html) *(official)* — Finnhub's hosted MCP server: ~70 tools for quotes, financials, estimates, filings, funds, forex, crypto and economic data; OAuth login. · [details](https://tradingaihub.com/tools/finnhub-mcp/)
+- [FlashAlpha](https://flashalpha.com/docs/mcp) - Remote MCP server and REST API for options analytics: dealer exposure by strike, gamma flip, call and put walls, 0DTE analytics and volatility surfaces; 75 tools over Streamable HTTP; free plan at 5 requests a day. `official`
 
 ## Trading & broker MCPs
 
