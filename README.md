@@ -77,6 +77,7 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 - 🔴 [Paper Invest MCP](https://github.com/paperinvest/mcp-server) — Paper trading MCP: practice strategies without real money. ⭐ 24 · [details](https://tradingaihub.com/tools/paper-mcp/)
 - ✅ [Interactive Brokers MCP (hosted)](https://www.interactivebrokers.com/en/trading/ai-integrations.php) *(official)* — IBKR hosted MCP endpoint for portfolio data, monitoring and authorized trade actions. · [details](https://tradingaihub.com/tools/ibkr-mcp/)
 - ✅ [Robinhood Trading MCP (official)](https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/) *(official)* — Robinhood's hosted MCP for external agents: read your accounts and trade stocks, options and crypto in a dedicated agent account. · [details](https://tradingaihub.com/tools/robinhood-trading-mcp/)
+- [Tickwire MetaTrader MCP](https://github.com/Desmath3/metatrader-mcp) - Hosted MCP and REST API for MT4 and MT5 accounts: telemetry, market data and guarded order execution with scoped agent keys. `official`
 
 ## Crypto & DeFi
 
